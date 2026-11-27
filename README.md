@@ -1,8 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani, penetration tester | software developer | web developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Web%20Developer%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani - Penetration Tester | Web Developer | Software Developer" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
+
+[![GitHub](https://img.shields.io/badge/GitHub-voidbit404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/voidbit404)
 
 </div>
 
@@ -134,9 +135,9 @@ GitHub for code, Gists for snippets, Pastebin for quick shares, Mega.nz for bulk
 
 <div align="center">
 
-<img width="420" src="https://github-readme-stats.vercel.app/api?username=nashzhee404&amp;show_icons=true&amp;bg_color=141321&amp;title_color=f8d847&amp;text_color=e6e4ea&amp;icon_color=f8d847&amp;border_color=2a1b3d&amp;hide_border=true" alt="GitHub stats for nashzhee404" />
+<img width="420" src="https://github-readme-stats.vercel.app/api?username=voidbit404&amp;show_icons=true&amp;bg_color=141321&amp;title_color=f8d847&amp;text_color=e6e4ea&amp;icon_color=f8d847&amp;border_color=2a1b3d&amp;hide_border=true" alt="GitHub stats for voidbit404" />
 
-<img width="420" src="https://streak-stats.demolab.com?user=nashzhee404&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak for nashzhee404" />
+<img width="420" src="https://streak-stats.demolab.com?user=voidbit404&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak for voidbit404" />
 
 </div>
 
@@ -148,7 +149,7 @@ GitHub for code, Gists for snippets, Pastebin for quick shares, Mega.nz for bulk
 
 For testing requests, include scope, authorization, and objective. I only test within authorized scope.
 
-[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/voidbit404)
+[![GitHub](https://img.shields.io/badge/GitHub-voidbit404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/voidbit404)
 
 </div>
 
@@ -166,7 +167,7 @@ For testing requests, include scope, authorization, and objective. I only test w
 
 <div align="center">
 
-![Profile views](https://komarev.com/ghpvc/?username=nashzhee404&color=00ffaa&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=voidbit404&color=00ffaa&style=flat-square)
 
 
 </div>
