@@ -1,238 +1,172 @@
 <div align="center">
 
-# Hello, I'm Giovani 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D47A1,100:4FC3F7&amp;height=200&amp;section=header&amp;text=Giovani&amp;fontSize=64&amp;fontColor=ffffff&amp;fontAlignY=36&amp;desc=Penetration%20Tester%20%7C%20Software%20Developer&amp;descAlignY=54&amp;descSize=16" alt="Giovani, penetration tester | software developer | web developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=30&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Linux+Enthusiast;Security+Researcher;CLI+Developer;Fedora+%2B+Hyprland+User;Compiler+%26+Crypto+Explorer" />
+[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/nashzhee404)
 
 </div>
 
 ---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DARK-THEME-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-Advanced-black?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/Workflow-CLI%20-00ff99?style=for-the-badge&logo=gnubash&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Python-Compiler%20Stack-yellow?style=for-the-badge&logo=python&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Cryptography-XOR%20%7C%20RSA%20%7C%20DSA-red?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Swift-iOS%20Development-orange?style=for-the-badge&logo=swift&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML-Markup%20Language-e34c26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-Styling%20Engine-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-Frontend%20Logic-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-Type%20Safe%20JS-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React.js-Component%20UI-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-</p>
+## About Me
+
+I'm Giovani, a penetration tester and software developer with over 6 years of experience across web app pentesting, web/software development, CLI development, exploit development, and system/server management. I work end-to-end: auditing applications for weaknesses, building the tools and fixes, and hardening the servers they run on.
+
+I like to build CLI programs. Most use Python, Go, and Bash. They are lightweight, low on CPU and memory, and fast. They use customized threads when needed. Builds work cross-platform, with specific builds only for macOS when needed.
 
 ---
 
-# About Me
+## Tech and Stack
 
-Hello! I'm **Giovani**, a passionate coder and security enthusiast who enjoys programming, building tools, and exploring systems.
+### Languages
 
-I like experimenting with Linux, customizing my environment, and optimizing workflows for performance and productivity. My main setup is a **Fedora + Hyprland** environment built around a minimal, keyboard-driven workflow.
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="44" height="44" alt="Python" /><br /><sub><b>Python</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original.svg" width="44" height="44" alt="Go" /><br /><sub><b>Go</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" width="44" height="44" alt="Bash" /><br /><sub><b>Bash</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="44" height="44" alt="JavaScript" /><br /><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="44" height="44" alt="TypeScript" /><br /><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="44" height="44" alt="HTML5" /><br /><sub><b>HTML</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="44" height="44" alt="CSS3" /><br /><sub><b>CSS</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/swift/swift-original.svg" width="44" height="44" alt="Swift" /><br /><sub><b>Swift</b></sub></td>
+  </tr>
+</table>
 
-I am also interested in **penetration testing and vulnerability research**, especially understanding how systems fail and how vulnerabilities appear in real-world applications.
+### Frameworks
 
-Things I enjoy doing:
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="44" height="44" alt="React" /><br /><sub><b>React</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="44" height="44" alt="Next.js" /><br /><sub><b>Next.js</b></sub></td>
+  </tr>
+</table>
 
-- Discovering vulnerabilities such as **SQL Injection (SQLi)**  
-- Finding **Cross-Site Scripting (XSS)** issues  
-- Testing **Remote Code Execution (RCE)** vectors  
-- Identifying **server misconfigurations and insecure deployments**  
-- Performing **reconnaissance and attack surface mapping**  
-- Discovering **exposed credentials and sensitive configuration files**
+### Databases
 
-I often search for **credentials leaks across different frameworks and technologies**, not limited to `.env` files but also various configuration files used by many frameworks and applications.
+<table>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="44" height="44" alt="MySQL" /><br /><sub><b>MySQL</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="44" height="44" alt="PostgreSQL" /><br /><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" width="44" height="44" alt="Redis" /><br /><sub><b>Redis</b></sub></td>
+  </tr>
+</table>
 
-For every vulnerability or issue discovered, I enjoy writing **clear technical reports explaining the impact and reproduction steps**.
+### Build Targets and Tools
 
-Most of my workflow relies on **custom-built tools** that I develop myself for recon, scanning, and vulnerability discovery.
-
----
-
-# Operating System Experience
-
-I work with multiple operating systems depending on the project or experiment.
-
-- **Fedora (Primary)** – main OS for development and security research  
-- **Arch Linux** – experimentation and learning system internals  
-- **Kali Linux** – security labs and pentesting environments  
-- **Windows** – RDP testing and deployment tasks  
-- **VM Labs** – isolated environments for exploit testing and experiments  
-
-### Preferred Setup
-
-**Fedora + Hyprland** — minimal, customized, and optimized for speed.
-
----
-
-# Technologies I Use
-
-### Programming & Scripting
-
-- Python  
-- Bash  
-- JavaScript / TypeScript  
-- HTML / CSS  
-- React.js  
-- Swift  
-
-### Tools & Platforms
-
-- CLI-first development  
-- Docker  
-- Git / GitHub  
-- Pastebin  
-- Custom terminal environments  
-- System optimization and performance tuning  
+- VM and VPS builds for CLI development and testing
+- Cross-platform CLI builds for Windows, macOS, and Linux
+- Swift builds for Mac apps
+- Website builds with JavaScript / TypeScript, HTML / CSS, React.js, and Next.js
 
 ---
 
-# Security Research & Pentesting
+## Security Research
 
-I enjoy exploring how applications and systems behave under security testing.
+### Focus
 
-### Focus Areas
+Web application security, vulnerability discovery, recon and enumeration, fingerprinting, OSINT and metadata forensics, username and credential intelligence, network discovery, exploit experiments in lab VMs, misconfiguration analysis, and credential exposure research.
 
-- Web Application Security  
-- Vulnerability Discovery  
-- Reconnaissance & Enumeration  
-- Exploit Experiments  
-- Misconfiguration Analysis  
-- Credential Exposure Discovery  
+### Credential Exposure
 
-### Common Vulnerabilities I Test
-
-- SQL Injection (SQLi)  
-- Cross-Site Scripting (XSS)  
-- Remote Code Execution (RCE)  
-- Authentication / Authorization Issues  
-- Server Misconfigurations  
-- Sensitive File Exposure  
-
-### Credential Discovery
-
-One area I enjoy researching is **exposed credentials in web applications**.
-
-This includes searching for sensitive configuration files used by various frameworks and technologies, such as:
-
-- `.env` files  
-- framework configuration files  
-- backup files  
-- environment variables  
-- API keys and tokens  
-- database credentials  
-- cloud service credentials  
+I check beyond `.env`: framework configs, hosting panels such as WHM, cPanel, Plesk, and DirectAdmin, FTP/SFTP/SSH/SMTP configs, backup files, environment variables, API keys and tokens, database credentials, and cloud keys.
 
 ### Workflow
 
-1. Reconnaissance and target mapping  
-2. Manual testing and fuzzing  
-3. Vulnerability discovery  
-4. Exploit validation  
-5. Writing detailed vulnerability reports  
-
-Many parts of this process rely on **custom CLI tools that I build myself**.
-
----
-
-# Python Compilation & Code Protection
-
-I enjoy experimenting with **Python compilation and code protection**, combining learning and practical use.
-
-Tools I frequently use:
-
-- **PyArmor** – Python code obfuscation  
-- **Nuitka** – compiling Python scripts into binaries  
-- **Cython** – compiling Python into C extensions  
-
-Typical workflow:
-
-1. Develop Python scripts  
-2. Optimize code structure  
-3. Compile or obfuscate scripts  
-4. Deploy or share via GitHub / Pastebin  
+1. Recon and target mapping
+2. Subdomain, stack fingerprinting, and OSINT
+3. Manual testing and fuzzing
+4. Discovery with re-validation
+5. Credential and sensitive-file checks
+6. Exploit validation with evidence capture
+7. Detailed report with impact and fix notes
 
 ---
 
-# Cryptography & Security Experiments
+## Operating Systems
 
-I explore **practical cryptography** and lightweight encryption methods for learning and experimentation.
+| Environment | Use |
+| :--- | :--- |
+| Kali Linux (Custom, Primary) | Development and security research, all daily activity |
+| Fedora | Secondary setup with Hyprland |
+| Arch Linux | Internals and experimentation |
+| Windows | RDP testing and deployment tasks |
+| VM Labs | Isolated exploit testing and experiments |
 
-Algorithms I experiment with:
-
-- **XOR Encryption** – simple obfuscation techniques  
-- **RSA** – public/private key encryption  
-- **DSA** – digital signatures and verification  
-
-Projects I enjoy building:
-
-- CLI encryption tools  
-- payload encoding/decoding utilities  
-- secure script distribution tools  
-- code protection experiments  
+> Preferred: Kali Linux (Custom) for daily work, Fedora + Hyprland as secondary.
 
 ---
 
-# Hosting & Development Environment
+## Python Compilation and Code Protection
 
-- **GitHub** – project hosting and version control  
-- **Pastebin** – quick code sharing  
-- **Docker** – containerized environments  
-- **Netlify / Vercel** – web deployments  
-- **Windows RDP** – remote development/testing  
-- **Local VMs** – sandboxed testing labs  
+| Tool or practice | Purpose |
+| :--- | :--- |
+| PyArmor | Obfuscation |
+| Nuitka | Python to binary builds |
+| Cython | C extensions |
+| PyInstaller | Standalone executables |
+| RSA/DSA license tiers | Anti-tamper and kill-switch handling |
+| Bundle analysis | Fernet, base64, and marshal unwrapping without payload execution |
+
+*Build flow: develop, optimize structure, compile or obfuscate, inject and verify license, deploy.*
 
 ---
 
-# Contribution Streak
+## Cryptography
+
+| Primitive | Scope |
+| :--- | :--- |
+| XOR | Basic obfuscation tests |
+| RSA | Public/private key encryption |
+| DSA | Signatures and verification |
+
+I build CLI encrypt/decrypt helpers, payload encode/decode utilities, license sign and revoke flows, AES-256-GCM HTML protection tests, and small code protection experiments.
+
+---
+
+## Hosting and Environment
+
+GitHub for code, Gists for snippets, Pastebin for quick shares, Mega.nz for bulk sync, Telegram for alerts and delivery, Docker for isolated runs, VPS and web hosting for web deploys, Windows RDP for remote testing, local VMs for sandbox work.
+
+---
+
+## Activity
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=voidbit404&theme=tokyonight&hide_border=true)
+<img width="420" src="https://github-readme-stats.vercel.app/api?username=nashzhee404&amp;show_icons=true&amp;bg_color=141321&amp;title_color=f8d847&amp;text_color=e6e4ea&amp;icon_color=f8d847&amp;border_color=2a1b3d&amp;hide_border=true" alt="GitHub stats for nashzhee404" />
+
+<img width="420" src="https://streak-stats.demolab.com?user=nashzhee404&amp;theme=radical&amp;hide_border=true" alt="GitHub contribution streak for nashzhee404" />
 
 </div>
 
 ---
 
-# Community & Open Source
+## Contact
 
-I enjoy learning from the open-source community and experimenting with new tools and technologies.
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Open%20Source-Enthusiast-brightgreen?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Linux-Custom%20Environment-black?style=for-the-badge&logo=linux"/>
-  <img src="https://img.shields.io/badge/CLI-Workflow-blue?style=for-the-badge"/>
-</p>
+For testing requests, include scope, authorization, and objective. I only test within authorized scope.
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-nashzhee404-141321?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/voidbit404)
 
-# Favorite Quote
-
-> "F*** you, Microsoft."  
-> — Linus Torvalds
+</div>
 
 ---
 
-# Contact
+## Fun Facts
 
-Email: [test@mail.ru](mailto:test@mail.ru)  
-Telegram: [@test](https://t.me/test)
-
----
-
-# Fun Facts
-
-- I build most of my tools as **CLI-first utilities**  
-- I enjoy **finding vulnerabilities and documenting them**  
-- Minimal environments help me stay focused  
-- I prefer **custom tools over heavy frameworks**  
+- I create CLI programs mostly in a VM or on a VPS
+- I like building websites, Mac apps, and CLI tools
+- I build CLI tools as cross-platform builds, plus specific builds only for macOS when needed
+- The programs I build are lightweight, low on CPU and memory, yet fast
+- I handle everything myself, from writing the code to testing and deployment
 
 ---
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=voidbit404&color=00ffaa&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=nashzhee404&color=00ffaa&style=flat-square)
 
-**Customized without limits**
 
 </div>
